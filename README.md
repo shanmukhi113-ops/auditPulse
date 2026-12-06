@@ -1,6 +1,8 @@
 # AuditPulse
 
-**A mobile-first audit planning and team management tracker built for Quality (QC) teams. (Built specifically for L&T's Quality PM) **
+> **Built specifically for the PM of Larsen & Toubro (L&T), Hyderabad.**
+
+**A mobile-first audit planning and team management tracker built for Quality (QC) teams.**
 
 AuditPulse helps a QC manager run the monthly audit programme across multiple lines of business without opening individual audits. It handles who audits whom, how much each QC carries, when feedback goes out, and what the weekly feedback email should say. It runs entirely in the browser, so it works as a personal tracker on a phone.
 
@@ -68,4 +70,4 @@ Plain HTML, CSS and JavaScript. No frameworks, no dependencies. Fonts load from 
 
 ## Status
 
-Personal project/tracker for a QC team. Not affiliated with or endorsed by any employer.
+Built as a personal tool for the PM of Larsen & Toubro, Hyderabad. It is not an official L&T product and is not endorsed by or connected to company systems.
